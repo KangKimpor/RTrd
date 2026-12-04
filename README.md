@@ -89,8 +89,10 @@ The backtest imports `run_engine` from `indicator.py`, so it uses exactly the ch
 - None of the 144 settings were profitable on the training months.
 - The best of them broke about even on the held-out months: +4.8R over 364 trades, profit factor 1.02.
   That is noise, not an edge.
-- Moving the SL to break-even made results worse. The BE level is usually very close to entry, so trades
-  get stopped at BE before they can reach TP.
+- Moving the SL to break-even made no consistent difference. With the default settings it helped on the
+  training months (−59.9R with it, −80.8R without) and hurt on the test months (−58.2R with it, −43.1R
+  without). It lowers the win rate (about 25% against 33%). The typical BE level is about 1R from entry,
+  halfway to TP1.
 - About a third of touched zones die from a resweep of the swing.
 
 The full report is in [backtest/results/report.md](backtest/results/report.md). It has results by session

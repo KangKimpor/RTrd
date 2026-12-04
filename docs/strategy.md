@@ -48,7 +48,7 @@ only signal once or die. A dead zone never comes back.
 invalid". Examples 1, 2 and 3 all have candles that close outside the zone on the **near** side (price
 moving away towards the target) before the signal, and you marked them as valid. So the script kills a
 zone only for a close beyond the far side. If you meant both sides, it is a one-line change. With that
-change, examples 1 to 3 would stop signalling.
+change, examples 1, 2, 3 and 5 would stop signalling.
 
 ## 5. Confluences (2 of 3, on closed 1m candles after the touch)
 
